@@ -28,7 +28,7 @@
             @if (ViewData.ModelState.IsValid)
             {
                 <div class="form-group">
-                // CC 2026:Display the BP category with a color-coded span based on the category
+                @* CC 2026:Display the BP category with a color-coded span based on the category *@
                     <span class="@(Model.BP.Category switch
                     {
                         BPCalculator.BPCategory.Low => "bp-low",
