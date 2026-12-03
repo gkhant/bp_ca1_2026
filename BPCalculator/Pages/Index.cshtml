@@ -7,6 +7,7 @@
 
 
 <h4>BP Category Calculator</h4>
+
 <hr />
 <div class="row">
     <div class="col-md-4">
@@ -40,6 +41,19 @@
                         @Html.DisplayFor(model => model.BP.Category)
                     </span>
                 </div>
+                @* CC 2026 Added Feature: Show HSE information for Pre-High and High categories *@
+                @if (Model.BP.Category == BPCalculator.BPCategory.PreHigh ||
+                     Model.BP.Category == BPCalculator.BPCategory.High)
+                {
+                    <div class="form-group">
+                        <a href="https://www2.hse.ie/conditions/high-blood-pressure-hypertension/"
+                           class="btn btn-primary"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                             BP information (HSE)
+                        </a>
+                    </div>
+                }
             }
         </form>
     </div>
