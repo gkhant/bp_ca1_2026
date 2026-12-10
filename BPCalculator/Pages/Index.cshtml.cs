@@ -1,11 +1,13 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
+#pragma warning disable MA0048 // Razor Page class names intentionally match their .cshtml file naming convention
+
 // page model
 
 namespace BPCalculator.Pages
 {
-    public class BloodPressureModel : PageModel
+    public class IndexModel : PageModel
     {
         [BindProperty]                              // bound on POST
         public BloodPressure BP { get; set; }
