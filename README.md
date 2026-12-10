@@ -60,7 +60,7 @@ Boundary value analysis
 Input validation rules
 Systolic/diastolic relationship validation
 
-Used 'dotnet test' to run the unit test locally on Visual Studio Code:
+I used 'dotnet test' to run the unit test locally on Visual Studio Code:
 
 <img width="1071" height="1157" alt="image" src="https://github.com/user-attachments/assets/3e1856ce-2a08-44d1-8b09-91aef9c9201f" />
 
