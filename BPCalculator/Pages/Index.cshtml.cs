@@ -27,4 +27,5 @@ namespace BPCalculator.Pages
             return Page();
         }
     }
+
 }
