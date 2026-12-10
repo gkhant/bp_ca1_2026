@@ -1,6 +1,5 @@
-(*  CC 2026: BDD Tests for Blood Pressure Calculator
-    This file contains the feature tests for the Blood Pressure Calculator.
-    It uses Gherkin syntax to define the scenarios and expected outcomes.)
+# CC 2026: BDD tests for the Blood Pressure Calculator
+# Scenarios define expected blood pressure categories.
 
 Feature: Blood Pressure Classification
 
