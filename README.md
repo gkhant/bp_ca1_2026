@@ -65,6 +65,28 @@ Systolic and Diastolic Relationship Tests - Additional tests to verify the rule 
 | 120 / 70 | Valid |
 | 140 / 90 | Valid |
 
+### New Feature Tests
+The Categorisation returned is colour-coded in accordance with its value. 
+When the values entered are determined to be 'pre-high' or 'high' the app will display a button that links to the HSE BP Information page
+
+1. 120/70 - Pre High - Button is available and HSE Information Page is shown when clicked
+   
+   <img width="1800" height="955" alt="image" src="https://github.com/user-attachments/assets/21b2d582-0fee-44a0-97cd-a9a584232641" />
+
+   
+2. 140/90 - High - Button is available and HSE Information Page is shown when clicked
+
+   <img width="1841" height="945" alt="image" src="https://github.com/user-attachments/assets/b2947eed-b3fe-431f-aa20-3abeaac37bd8" />
+   
+
+3. 110/70 - Ideal - No Button is displayed
+
+   <img width="791" height="707" alt="image" src="https://github.com/user-attachments/assets/797c257c-532d-46b3-a87f-f16ec83c4052" />
+   
+
+4. 80/50 - Low - No Button is displayed
+
+  <img width="762" height="782" alt="image" src="https://github.com/user-attachments/assets/fdc2df6f-c7ce-4eb6-9a14-bd3437f40dbf" />
 
 
 Summary
@@ -75,6 +97,8 @@ Blood pressure classification logic
 Boundary value analysis
 Input validation rules
 Systolic/diastolic relationship validation
+
+New feature was tested locally with 'dotnet run --project  BPCalculator'.
 
 I used 'dotnet test' to run the unit test locally on Visual Studio Code:
 
