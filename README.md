@@ -110,3 +110,43 @@ I also ran with 'dotnet test -- logger trx' command to create a test file in the
 <img width="457" height="947" alt="image" src="https://github.com/user-attachments/assets/cf341a4c-4168-4778-b4ca-3e2b8ad7e0b0" />
 
 
+# 4. Branch 4 - BP_BDDTests
+Reviewing the recording of MC CSD 8, and as I have very little experience in CI/CD, I followed the steps as was demonstrated during that class. I installed REQNROLL, I did need AI assistance to make sure the correct tools were installed so I could proceed with the BDD tests.
+
+Reqnroll:
+<img width="1180" height="368" alt="image" src="https://github.com/user-attachments/assets/14d9c100-3916-4684-8679-d8451c38e752" />
+
+NUnit:
+<img width="1181" height="331" alt="image" src="https://github.com/user-attachments/assets/a44d3183-e540-404b-9b46-6ce62f239e21" />
+
+NUnit3TestAdapter
+<img width="1171" height="340" alt="image" src="https://github.com/user-attachments/assets/8f45ff59-1700-424f-a401-8b88c5769658" />
+
+
+Once the packages were installed I confirmed the package references:
+<img width="1230" height="344" alt="image" src="https://github.com/user-attachments/assets/dd690472-593c-4d70-81c5-3d2716675331" />
+
+
+## Features and Step Defintion added to the testing folder for BDD Tests
+<img width="577" height="222" alt="image" src="https://github.com/user-attachments/assets/27171e32-326f-467a-8b60-f56dee906664" />
+
+Feature:
+Added one scenario for each category
+<img width="802" height="721" alt="image" src="https://github.com/user-attachments/assets/e5c23649-5b53-4fdf-b4e2-4822d199c01f" />
+
+Steps:
+Again I needed assistance on this as I don't know C# at all. 
+<img width="711" height="772" alt="image" src="https://github.com/user-attachments/assets/f7efa6e8-fbc1-4c4e-967e-e9a7a34c2894" />
+<img width="840" height="477" alt="image" src="https://github.com/user-attachments/assets/7a367980-6d50-4f3f-95ca-ba1816d9bc5c" />
+
+Once this was in place and saved, I got an error in the 'BloodPressureSteps.cs' due to a conflict for the 'Assert' command, as the application was already using 'Xunit' and I has added 'NUnit' with both having 'Assert' defined. I resolved this by using the full command text to ensure the step definition used 'NUnit' ->
+<img width="851" height="167" alt="image" src="https://github.com/user-attachments/assets/986a2a5e-4ef7-4c7e-b5c7-d943833490cc" />
+
+Once this error was resolved, the scenarios are executed automatically as part of the test suite using 'dotnet build' followed by 'dotnet test':
+<img width="2030" height="964" alt="image" src="https://github.com/user-attachments/assets/802392a4-0680-4622-9331-67ebf5d48d31" />
+<img width="855" height="650" alt="image" src="https://github.com/user-attachments/assets/a11f944d-e349-4b1e-8e57-1c95c3b84e48" />
+
+Result: BDD and Unit Tests were run as a test suite
+Total tests were 27; failed 0; succeeded 27; skipped 0.
+
+
