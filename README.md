@@ -173,6 +173,15 @@ After ->
 No issues on SonarQube
 <img width="1482" height="617" alt="image" src="https://github.com/user-attachments/assets/63bd6f33-67e7-46e4-8955-66750de79c71" />
 
+I added a new workflow for SonarQube by switching the project within to 'CI-Based' rather than automatic and adding the token to the secrets within the Repo (I deliberately ignore the 'skip secret' option, as the secret setup was part of the course so I chose to align with that approach):
+<img width="1487" height="1041" alt="image" src="https://github.com/user-attachments/assets/d5bcf371-e61d-46d3-a942-d4faab72f606" />
+
+<img width="1487" height="1041" alt="image" src="https://github.com/user-attachments/assets/de97de69-c320-4198-a781-cc623b6dab47" />
+<img width="1190" height="695" alt="image" src="https://github.com/user-attachments/assets/a68ac609-73ff-46ed-a91a-e762b579e404" />
+
+The new SonarQube related workflow was added:
+<img width="1985" height="1056" alt="image" src="https://github.com/user-attachments/assets/53e5373f-56c7-4fd1-ab1b-dfcb42ab4ef2" />
+
 
 
 
