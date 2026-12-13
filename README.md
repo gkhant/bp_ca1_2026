@@ -150,3 +150,15 @@ Result: BDD and Unit Tests were run as a test suite
 Total tests were 27; failed 0; succeeded 27; skipped 0.
 
 
+5. Code Analysis with SonarCloud (now called SonarQube Cloud)
+Logged into SonarQube Cloud using Git and selected the 'free' option. Once the 'organisation' was created, I added my repo/project.
+
+<img width="1527" height="1036" alt="image" src="https://github.com/user-attachments/assets/aaac3907-c48a-4f01-ae1c-daf7977c2e22" />
+
+<img width="1537" height="942" alt="image" src="https://github.com/user-attachments/assets/eb375963-a6c7-4a26-b6c0-5e08cbf3f0f4" />
+
+The results are attached here:
+<img width="1601" height="970" alt="image" src="https://github.com/user-attachments/assets/4fd3552e-7660-4905-928e-878cafd05d23" />
+
+
+
