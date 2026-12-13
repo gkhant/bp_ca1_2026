@@ -1,4 +1,4 @@
-# CC 2026: BDD tests for the Blood Pressure Calculator
+# CC 2026: BDD tests for the Blood Pressure Calculator ->
 # Scenarios define expected blood pressure categories.
 
 Feature: Blood Pressure Classification
