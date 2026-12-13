@@ -150,7 +150,7 @@ Result: BDD and Unit Tests were run as a test suite
 Total tests were 27; failed 0; succeeded 27; skipped 0.
 
 
-5. Code Analysis with SonarCloud (now called SonarQube Cloud)
+5. Branch 5 - BP_CodeQuality -Code Analysis with SonarCloud (now called SonarQube Cloud)
 Logged into SonarQube Cloud using Git and selected the 'free' option. Once the 'organisation' was created, I added my repo/project.
 
 <img width="1527" height="1036" alt="image" src="https://github.com/user-attachments/assets/aaac3907-c48a-4f01-ae1c-daf7977c2e22" />
@@ -159,6 +159,10 @@ Logged into SonarQube Cloud using Git and selected the 'free' option. Once the '
 
 The results are attached here:
 <img width="1601" height="970" alt="image" src="https://github.com/user-attachments/assets/4fd3552e-7660-4905-928e-878cafd05d23" />
+
+After checking the SonarQube analysis, it had a recommendation to change '_Layout.cshtml' for the '@rendersync' to by async, so I updated accoringly:
+
+<img width="1521" height="970" alt="image" src="https://github.com/user-attachments/assets/f9f1b4db-3876-4307-ab49-18b35fad999b" />
 
 
 
