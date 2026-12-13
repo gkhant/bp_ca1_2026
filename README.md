@@ -182,6 +182,9 @@ I added a new workflow for SonarQube by switching the project within to 'CI-Base
 The new SonarQube related workflow was added:
 <img width="1985" height="1056" alt="image" src="https://github.com/user-attachments/assets/53e5373f-56c7-4fd1-ab1b-dfcb42ab4ef2" />
 
+And can be seen under actions:
+<img width="1257" height="776" alt="image" src="https://github.com/user-attachments/assets/93c0d4bb-456a-4098-a6f0-7a078086a284" />
+
 
 
 
