@@ -161,8 +161,18 @@ The results are attached here:
 <img width="1601" height="970" alt="image" src="https://github.com/user-attachments/assets/4fd3552e-7660-4905-928e-878cafd05d23" />
 
 After checking the SonarQube analysis, it had a recommendation to change '_Layout.cshtml' for the '@rendersync' to by async, so I updated accoringly:
-
+Before ->
 <img width="1521" height="970" alt="image" src="https://github.com/user-attachments/assets/f9f1b4db-3876-4307-ab49-18b35fad999b" />
+
+Code Change ->
+<img width="921" height="482" alt="image" src="https://github.com/user-attachments/assets/b0faf4d8-bd10-4bcb-bb49-5d7b669de749" />
+
+After ->
+<img width="921" height="482" alt="image" src="https://github.com/user-attachments/assets/efa1a6b1-2ace-481a-9688-fc88ab0d0478" />
+
+No issues on SonarQube
+<img width="1482" height="617" alt="image" src="https://github.com/user-attachments/assets/63bd6f33-67e7-46e4-8955-66750de79c71" />
+
 
 
 
