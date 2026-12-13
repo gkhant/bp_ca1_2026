@@ -1,0 +1,47 @@
+# CC 2026: This workflow will check for security vulnerabilities in the project's dependencies.
+name: Dependency security check
+
+on:
+
+  push:
+
+    branches: [ "master" ]
+
+  pull_request:
+
+    branches: [ "master" ]
+
+  workflow_dispatch:
+
+jobs:
+
+  dependency-check:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+ 
+
+      - name: Run OWASP Dependency-Check
+        uses: dependency-check/Dependency-Check_Action@1e54355a8b4c8abaa8cc7d0b70aa655a3bb15a6c
+
+        with:
+          project: "BP Calculator"
+          path: "."
+          format: "HTML"
+          out: "reports"
+          args: "--failOnCVSS 8"
+
+      - name: Upload dependency report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dependency-check-report
+          path: reports
+          if-no-files-found: warn
+
+ 
