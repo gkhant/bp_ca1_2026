@@ -150,7 +150,7 @@ Result: BDD and Unit Tests were run as a test suite
 Total tests were 27; failed 0; succeeded 27; skipped 0.
 
 
-5. Branch 5 - BP_CodeQuality -Code Analysis with SonarCloud (now called SonarQube Cloud)
+# 5. Branch 5 - BP_CodeQuality -Code Analysis with SonarCloud (now called SonarQube Cloud)
 Logged into SonarQube Cloud using Git and selected the 'free' option. Once the 'organisation' was created, I added my repo/project.
 
 <img width="1527" height="1036" alt="image" src="https://github.com/user-attachments/assets/aaac3907-c48a-4f01-ae1c-daf7977c2e22" />
@@ -186,5 +186,15 @@ And can be seen under actions:
 <img width="1257" height="776" alt="image" src="https://github.com/user-attachments/assets/93c0d4bb-456a-4098-a6f0-7a078086a284" />
 
 
+# 6. Branch 6 - BP_DependencyCheck
+Added the Dependency Check workflow (needed AI assistance with the YAML file), to check for project dependencies for known vulnerabilities. THis will run on push and pull requests to the 'master' branch (with the option to run manually if required).
+A HTML report is generated which is included as a workflow 'artifact'.
+<img width="1667" height="1142" alt="image" src="https://github.com/user-attachments/assets/0b797ebd-0c7d-48cd-9f78-cca8466d1b95" />
+
+Report as Workflow Artifact ->
+<img width="1537" height="1045" alt="image" src="https://github.com/user-attachments/assets/2b0a3393-b5d6-4a23-8f08-f9bf7c6ff745" />
+
+Screenshot of summary findings ->
+<img width="1542" height="1082" alt="image" src="https://github.com/user-attachments/assets/e2623e39-9f6d-498f-842c-55615dcc553f" />
 
 
