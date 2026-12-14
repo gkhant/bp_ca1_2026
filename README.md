@@ -332,3 +332,12 @@ Re-ran my Staging slot and telemetry can be seen:
 Staging deployment Confirmed:
 <img width="2185" height="1222" alt="image" src="https://github.com/user-attachments/assets/1c903606-2921-4729-ba29-ee194ba36676" />
 
+Deployment Slot 'swapped' in Azure to use Production:
+
+<img width="2282" height="317" alt="image" src="https://github.com/user-attachments/assets/947715a7-61d7-442a-abe0-e9a873692a76" />
+
+App running in Production URL:
+
+<img width="832" height="905" alt="image" src="https://github.com/user-attachments/assets/c9fcb493-74f4-4877-9572-90d08560bb23" />
+
+
