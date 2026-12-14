@@ -323,3 +323,8 @@ Updated 'build.yml' file after failed checks at sonarqube during Pull Request, h
 
 <img width="1626" height="1117" alt="image" src="https://github.com/user-attachments/assets/85dbe25a-9512-4b1e-8533-80b4ac3a891a" />
 
+Re-ran my Staging slot and telemetry can be seen:
+
+<img width="1842" height="995" alt="image" src="https://github.com/user-attachments/assets/e6230d51-862e-4b25-be80-f344d862bedb" />
+
+<img width="2247" height="1137" alt="image" src="https://github.com/user-attachments/assets/a7b1029f-3402-46c6-9ca4-944c033c4b9a" />
