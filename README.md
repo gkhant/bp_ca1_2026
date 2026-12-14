@@ -220,6 +220,7 @@ Update of files to use 1.22.1 ->
 Enablement of 'escapeHtml' ->
 <img width="1032" height="252" alt="image" src="https://github.com/user-attachments/assets/a30d5c28-ea0c-4fa3-8c96-0b4a77c4e9a7" />
 
+
 Dependency Check Report (v2)->
 <img width="1255" height="1090" alt="image" src="https://github.com/user-attachments/assets/1c013828-e157-4f58-83df-ac82cfa14c06" />
 
@@ -236,9 +237,11 @@ App was retested locally successfully and then pushed to merge with the master b
 Based on the lecture slides/transcripts/recording I created a Web App for my Application. I did struggle with this for a bit as I was confused over the correct tier option to allow the creation of the Deployment Slot for the 'Staging'. In the end, upgraded to the 'S1' tier so I could get this done.
 
 Resource Group was created: cc-rg-bmi-lab20261005
+
 <img width="887" height="384" alt="image" src="https://github.com/user-attachments/assets/d3dc219c-9c7a-45b5-9956-767c200a4803" />
 
 Web App:
+
 <img width="913" height="365" alt="image" src="https://github.com/user-attachments/assets/35862300-c2d9-44f0-8541-244c6353074a" />
 
 With the changed pricing tier, I created a Deployment Slot for 'staging', to facilitate the 'Blue-Green' strategy as discussed during the classes. 
@@ -247,11 +250,16 @@ My reasoning for this approach is that it reflects what I would be used to in my
 <img width="928" height="392" alt="image" src="https://github.com/user-attachments/assets/e3c45037-6d18-4514-9178-dd1ac78f2c87" />
 
 Staging Slot setup:
+
 <img width="783" height="407" alt="image" src="https://github.com/user-attachments/assets/bfe5a2ef-c0fd-4f58-a26d-bb80e946578a" />
 
 Workflow file generated:
+
 <img width="902" height="373" alt="image" src="https://github.com/user-attachments/assets/254df473-ceff-479f-a2a1-0ef7fcf1d142" />
 
+Staging Deployment Workflow:
+
+<img width="668" height="310" alt="image" src="https://github.com/user-attachments/assets/57445d41-5d28-46ec-92d0-d51ffbc83f8a" />
 
 
 
