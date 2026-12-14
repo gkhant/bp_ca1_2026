@@ -2,15 +2,15 @@
 Blood Pressure Calculator
 ASP.Net Core
 
-# 1. Branch 1 - BP_Workflow -> Created GitHub Actions Workflow
+## 1. Branch 1 - BP_Workflow -> Created GitHub Actions Workflow
 Created a workflow branch for the .NET workflow configuration
 Merged into 'Master'
 
-# 2. Branch 2 - BP_Categorisation_2026
+## 2. Branch 2 - BP_Categorisation_2026
 Implemented BP Categorisation Logic as per CA1 specification
 and added Colour Coding added for categorisation (as part of the new feature)  
 
-# 3. Branch 3 - BP_NewFeature
+## 3. Branch 3 - BP_NewFeature
 My added feature can be described in the following 'user story' type text:
 
 Blood Pressure Guidance
@@ -21,7 +21,7 @@ I want my result to be colour-coded and see a link to the HSE Guidance page when
 
 So that the result can be understood and be provided with reliable medical information
 
-# 4. Branch 4 - BP_UnitTests
+## 4. Branch 4 - BP_UnitTests
 Created Unit tests for the following:
 
 
@@ -121,7 +121,7 @@ I also ran with 'dotnet test -- logger trx' command to create a test file in the
 <img width="457" height="947" alt="image" src="https://github.com/user-attachments/assets/cf341a4c-4168-4778-b4ca-3e2b8ad7e0b0" />
 
 
-# 5. Branch 5 - BP_BDDTests
+## 5. Branch 5 - BP_BDDTests
 Reviewing the recordings/transcripts, and as I have very little experience in CI/CD, I followed the steps as was demonstrated during that class. I installed REQNROLL, I did need AI assistance to make sure the correct tools were installed so I could proceed with the BDD tests.
 
 Reqnroll:
@@ -138,7 +138,7 @@ Once the packages were installed I confirmed the package references:
 <img width="1230" height="344" alt="image" src="https://github.com/user-attachments/assets/dd690472-593c-4d70-81c5-3d2716675331" />
 
 
-## Features and Step Defintion added to the testing folder for BDD Tests
+### Features and Step Defintion added to the testing folder for BDD Tests
 <img width="577" height="222" alt="image" src="https://github.com/user-attachments/assets/27171e32-326f-467a-8b60-f56dee906664" />
 
 Feature:
@@ -161,7 +161,7 @@ Result: BDD and Unit Tests were run as a test suite
 Total tests were 27; failed 0; succeeded 27; skipped 0.
 
 
-# 6. Branch 6 - BP_CodeQuality -Code Analysis with SonarCloud (now called SonarQube Cloud)
+## 6. Branch 6 - BP_CodeQuality -Code Analysis with SonarCloud (now called SonarQube Cloud)
 Logged into SonarQube Cloud using Git and selected the 'free' option. Once the 'organisation' was created, I added my repo/project.
 
 <img width="1527" height="1036" alt="image" src="https://github.com/user-attachments/assets/aaac3907-c48a-4f01-ae1c-daf7977c2e22" />
@@ -197,7 +197,7 @@ And can be seen under actions:
 <img width="1257" height="776" alt="image" src="https://github.com/user-attachments/assets/93c0d4bb-456a-4098-a6f0-7a078086a284" />
 
 
-# 7. Branch 7 - BP_DependencyCheck
+## 7. Branch 7 - BP_DependencyCheck
 Added the Dependency Check workflow (needed AI assistance with the YAML file), to check for project dependencies for known vulnerabilities. THis will run on push and pull requests to the 'master' branch (with the option to run manually if required).
 A HTML report is generated which is included as a workflow 'artifact'.
 <img width="1667" height="1142" alt="image" src="https://github.com/user-attachments/assets/0b797ebd-0c7d-48cd-9f78-cca8466d1b95" />
@@ -209,7 +209,7 @@ Screenshot of summary findings ->
 <img width="1542" height="1082" alt="image" src="https://github.com/user-attachments/assets/e2623e39-9f6d-498f-842c-55615dcc553f" />
 
 
-# 8. Branch 8 - BP_FixDependencies
+## 8. Branch 8 - BP_FixDependencies
 The OWASP Dependency Check Report identified high-severity findings for JQuery across four library files. These were updated to utilise version 1.22.1. The 'escapeHtml' was also enabled to resolve the cross site scripting through validation messages vulnerability also. (AI assistance was required for this).  
 
 The application was tested locally again to ensure the app was still functioning as expected; and then the updates were pushed As can be seen from the Dependency Report, the 'high' severity issues have been dealt with.
@@ -228,5 +228,25 @@ The 'medium' severities were removed by updating the jquery version to 3.8.0
 
 App was retested locally successfully and then pushed to merge with the master branch. The Dependency Check Workflow ran with the report confirming no open vulnerabilities
 <img width="1462" height="947" alt="image" src="https://github.com/user-attachments/assets/215778a5-3c2c-47d4-89ed-e2cd0e06019e" />
+
+
+# Continuous Deployment Section
+
+## Web App creation and Setup of Staging area for Deployment
+Based on the lecture slides/transcripts/recording I created a Web App for my Application. I did struggle with this for a bit as I was confused over the correct tier option to allow the creation of the Deployment Slot for the 'Staging'. In the end, upgraded to the 'S1' tier so I could get this done.
+
+Resource Group was created: cc-rg-bmi-lab20261005
+<img width="887" height="384" alt="image" src="https://github.com/user-attachments/assets/d3dc219c-9c7a-45b5-9956-767c200a4803" />
+
+Web App:
+<img width="913" height="365" alt="image" src="https://github.com/user-attachments/assets/35862300-c2d9-44f0-8541-244c6353074a" />
+
+With the changed pricing tier, I created a Deployment Slot for 'staging', to facilitate the 'Blue-Green' strategy as discussed during the classes. 
+My reasoning for this approach is that it reflects what I would be used to in my day to day working life; make changes/new development in DEV, move to QA for testing TAT/BAT, and move to Production once the change/new development testing is approved and signed off. As I work between SAP ERP systems, CI/CD is not reflected in my role per se, the 'old' system would be Waterfall/Release based whereas the S4 HANA would be a combination of Release Management and the CI/CD approach depending on which technology stack you are on.
+
+<img width="928" height="392" alt="image" src="https://github.com/user-attachments/assets/e3c45037-6d18-4514-9178-dd1ac78f2c87" />
+
+
+
 
 
