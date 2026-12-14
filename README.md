@@ -2,6 +2,35 @@
 Blood Pressure Calculator
 ASP.Net Core
 
+### Software/Packages used: 
+Application and frontend
+.NET 10 / ASP.NET Core Razor Pages — application framework.
+
+Bootstrap — styling and layout.
+jQuery, jQuery Validation, and jQuery Validation Unobtrusive — client-side behavior and form validation.
+
+Testing and coverage
+xUnit 2.9.3 and xUnit Visual Studio runner 3.1.4 — unit testing.
+NUnit 5.0.0 and NUnit3TestAdapter 6.4.0 — BDD test execution.
+Reqnroll 3.3.4 — Gherkin/BDD scenarios with NUnit.
+Microsoft.NET.Test.Sdk 17.14.1 — .NET test infrastructure.
+Coverlet Collector 6.0.4 — test coverage collection.
+
+Telemetry and code generation
+Microsoft.OpenTelemetry 1.2.0 — telemetry integration.
+Microsoft.VisualStudio.Web.CodeGeneration.Design 2.0.3 and Microsoft.VisualStudio.Web.CodeGeneration.Tools 2.0.3 — scaffolding/code generation.
+
+Visual Studio, Azure, Github.
+
+My approach was to try to follow what was covered and demonstrated during the classes. My reasoning for this is because I have no experience with CI/CD in my current role so I wouldn't know of any alternatives. To be honest, I had probably not heard of 90-95% of the applications mentioned and discussed so this is why I thought in my situation it would be a more achievable target to follow what was included in the lecture videos and slides so I would have some point of reference.
+
+CI and analysis
+GitHub Actions — CI workflow automation.
+SonarQube Cloud and dotnet-sonarscanner — code analysis.
+dotnet-coverage — coverage collection in the workflow.
+Java 21 (Zulu) — configured for the Sonar scanner.
+GitHub Actions for checkout, cache, Java setup, and .NET setup.
+
 ## 1. Branch 1 - BP_Workflow -> Created GitHub Actions Workflow
 Created a workflow branch for the .NET workflow configuration
 Merged into 'Master'
@@ -339,5 +368,11 @@ Deployment Slot 'swapped' in Azure to use Production:
 App running in Production URL:
 
 <img width="832" height="905" alt="image" src="https://github.com/user-attachments/assets/c9fcb493-74f4-4877-9572-90d08560bb23" />
+
+Due to time constraints, the final piece of the assignment I think I can manage to achieve, is a very simple Performance Test from VS Code.
+It only represents small sequential response-time check and nothing else, e.g not a load test or End to Wnd. 
+<img width="920" height="1007" alt="image" src="https://github.com/user-attachments/assets/81b0ce4a-373b-4346-b3f4-25f6f80e85ef" />
+
+This is where my report finishes and unfortunately I have not managed to complete the whole assignment which I was originally quite confident of, but alas my current place of work has placed huge demands on my time over the last couple of months so the time I thought I'd have was not as expected so I have fallen short.
 
 
