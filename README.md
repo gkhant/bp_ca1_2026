@@ -246,6 +246,13 @@ My reasoning for this approach is that it reflects what I would be used to in my
 
 <img width="928" height="392" alt="image" src="https://github.com/user-attachments/assets/e3c45037-6d18-4514-9178-dd1ac78f2c87" />
 
+Staging Slot setup:
+<img width="783" height="407" alt="image" src="https://github.com/user-attachments/assets/bfe5a2ef-c0fd-4f58-a26d-bb80e946578a" />
+
+Workflow file generated:
+<img width="902" height="373" alt="image" src="https://github.com/user-attachments/assets/254df473-ceff-479f-a2a1-0ef7fcf1d142" />
+
+
 
 
 
