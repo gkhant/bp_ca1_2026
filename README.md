@@ -257,11 +257,57 @@ Workflow file generated:
 
 <img width="902" height="373" alt="image" src="https://github.com/user-attachments/assets/254df473-ceff-479f-a2a1-0ef7fcf1d142" />
 
+
 Staging Deployment Workflow:
 
 <img width="668" height="310" alt="image" src="https://github.com/user-attachments/assets/57445d41-5d28-46ec-92d0-d51ffbc83f8a" />
 
 
+App Running in 'Staging':
+
+<img width="613" height="422" alt="image" src="https://github.com/user-attachments/assets/7b470cfb-6cab-4d42-885a-12bde3abb1bd" />
+
+
+Basic Unit Tests:
+
+| Test No.| Test Scenario | Expected Result | HSE Link Yes/No? |
+|---|---|---|---|
+| 1 | 110 / 70 | Ideal (Green Test) | No |
+| 2 | 125 / 78 | Pre-High (Amber Text) | Yes |
+| 3 | 110 / 70 | High (Red text) | Yes |
+| 4 | 80 / 50 | Low | No (Blue Test) |
+| 5 | 110 / 70 | Validation Error | N/A |
 
 
 
+Test 1 - Result -> As Expected:
+
+<img width="500" height="447" alt="image" src="https://github.com/user-attachments/assets/c762d90c-01da-421b-93c6-0c3aa998b8e4" />
+
+
+Test 2 - Result -> As Expected:
+
+
+<img width="531" height="437" alt="image" src="https://github.com/user-attachments/assets/025991b2-a2a9-4537-a182-1356dc35fd72" />
+
+
+Test 3 - Result -> As Expected:
+
+<img width="511" height="447" alt="image" src="https://github.com/user-attachments/assets/e48b88e4-fa2d-45ed-acbf-777b2036a756" />
+
+
+Test 4 - Result -> As Expected:
+
+<img width="491" height="458" alt="image" src="https://github.com/user-attachments/assets/d13c58d7-9068-46ec-8d0a-75895d9b24b4" />
+
+
+Test 5 - Result -> As Expected:
+
+<img width="497" height="456" alt="image" src="https://github.com/user-attachments/assets/81dcada8-361a-4aa4-9fb0-c4d0c5d4aa86" />
+
+
+Added Telemetry package to Repo:
+
+I initially tried to do this through Azure but the 'Application Insights' did would not work. After much troubleshooting, I decided to go back to what was shown during the classes.
+
+<img width="1362" height="646" alt="image" src="https://github.com/user-attachments/assets/721cb89e-cd88-4ee8-b7f3-aa17ab2daaa9" />
