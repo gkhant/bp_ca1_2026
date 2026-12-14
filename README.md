@@ -8,9 +8,20 @@ Merged into 'Master'
 
 # 2. Branch 2 - BP_Categorisation_2026
 Implemented BP Categorisation Logic as per CA1 specification
-and added Colour Coding added for categorisation 
+and added Colour Coding added for categorisation (as part of the new feature)  
 
-# 3. Branch 3 - BP_UnitTests
+# 3. Branch 3 - BP_NewFeature
+My added feature can be described in the following 'user story' type text:
+
+Blood Pressure Guidance
+
+As a user of the Blood Pressure Calculator
+
+I want my result to be colour-coded and see a link to the HSE Guidance page when my reading is 'pre-high' or 'high',
+
+So that the result can be understood and be provided with reliable medical information
+
+# 4. Branch 4 - BP_UnitTests
 Created Unit tests for the following:
 
 
@@ -110,8 +121,8 @@ I also ran with 'dotnet test -- logger trx' command to create a test file in the
 <img width="457" height="947" alt="image" src="https://github.com/user-attachments/assets/cf341a4c-4168-4778-b4ca-3e2b8ad7e0b0" />
 
 
-# 4. Branch 4 - BP_BDDTests
-Reviewing the recording of MC CSD 8, and as I have very little experience in CI/CD, I followed the steps as was demonstrated during that class. I installed REQNROLL, I did need AI assistance to make sure the correct tools were installed so I could proceed with the BDD tests.
+# 5. Branch 5 - BP_BDDTests
+Reviewing the recordings/transcripts, and as I have very little experience in CI/CD, I followed the steps as was demonstrated during that class. I installed REQNROLL, I did need AI assistance to make sure the correct tools were installed so I could proceed with the BDD tests.
 
 Reqnroll:
 <img width="1180" height="368" alt="image" src="https://github.com/user-attachments/assets/14d9c100-3916-4684-8679-d8451c38e752" />
@@ -150,7 +161,7 @@ Result: BDD and Unit Tests were run as a test suite
 Total tests were 27; failed 0; succeeded 27; skipped 0.
 
 
-# 5. Branch 5 - BP_CodeQuality -Code Analysis with SonarCloud (now called SonarQube Cloud)
+# 6. Branch 6 - BP_CodeQuality -Code Analysis with SonarCloud (now called SonarQube Cloud)
 Logged into SonarQube Cloud using Git and selected the 'free' option. Once the 'organisation' was created, I added my repo/project.
 
 <img width="1527" height="1036" alt="image" src="https://github.com/user-attachments/assets/aaac3907-c48a-4f01-ae1c-daf7977c2e22" />
@@ -186,7 +197,7 @@ And can be seen under actions:
 <img width="1257" height="776" alt="image" src="https://github.com/user-attachments/assets/93c0d4bb-456a-4098-a6f0-7a078086a284" />
 
 
-# 6. Branch 6 - BP_DependencyCheck
+# 7. Branch 7 - BP_DependencyCheck
 Added the Dependency Check workflow (needed AI assistance with the YAML file), to check for project dependencies for known vulnerabilities. THis will run on push and pull requests to the 'master' branch (with the option to run manually if required).
 A HTML report is generated which is included as a workflow 'artifact'.
 <img width="1667" height="1142" alt="image" src="https://github.com/user-attachments/assets/0b797ebd-0c7d-48cd-9f78-cca8466d1b95" />
@@ -198,7 +209,7 @@ Screenshot of summary findings ->
 <img width="1542" height="1082" alt="image" src="https://github.com/user-attachments/assets/e2623e39-9f6d-498f-842c-55615dcc553f" />
 
 
-# 7. Branch 7 - BP_FixDependencies
+# 8. Branch 8 - BP_FixDependencies
 The OWASP Dependency Check Report identified high-severity findings for JQuery across four library files. These were updated to utilise version 1.22.1. The 'escapeHtml' was also enabled to resolve the cross site scripting through validation messages vulnerability also. (AI assistance was required for this).  
 
 The application was tested locally again to ensure the app was still functioning as expected; and then the updates were pushed As can be seen from the Dependency Report, the 'high' severity issues have been dealt with.
