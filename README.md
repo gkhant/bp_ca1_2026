@@ -318,3 +318,8 @@ Updated 'Startup.cs' for the Telemetry setup (AI Assisited) with 'Staging' slot 
 
 <img width="1327" height="757" alt="image" src="https://github.com/user-attachments/assets/f852c6c1-7edc-4d4a-bf75-ef3d2cc0022e" />
 
+
+Updated 'build.yml' file after failed checks at sonarqube during Pull Request, however I don't think the problem is reolved:
+
+<img width="1626" height="1117" alt="image" src="https://github.com/user-attachments/assets/85dbe25a-9512-4b1e-8533-80b4ac3a891a" />
+
