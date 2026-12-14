@@ -197,5 +197,23 @@ Report as Workflow Artifact ->
 Screenshot of summary findings ->
 <img width="1542" height="1082" alt="image" src="https://github.com/user-attachments/assets/e2623e39-9f6d-498f-842c-55615dcc553f" />
 
+
 # 7. Branch 7 - BP_FixDependencies
+The OWASP Dependency Check Report identified high-severity findings for JQuery across four library files. These were updated to utilise version 1.22.1. The 'escapeHtml' was also enabled to resolve the cross site scripting through validation messages vulnerability also. (AI assistance was required for this).  
+
+The application was tested locally again to ensure the app was still functioning as expected; and then the updates were pushed As can be seen from the Dependency Report, the 'high' severity issues have been dealt with.
+
+Update of files to use 1.22.1 ->
+<img width="1391" height="195" alt="image" src="https://github.com/user-attachments/assets/347f3be5-bf37-4651-8901-2e13fe0d5c33" />
+
+Enablement of 'escapeHtml' ->
+<img width="1032" height="252" alt="image" src="https://github.com/user-attachments/assets/a30d5c28-ea0c-4fa3-8c96-0b4a77c4e9a7" />
+
+Dependency Check Report (v2)->
+<img width="1255" height="1090" alt="image" src="https://github.com/user-attachments/assets/1c013828-e157-4f58-83df-ac82cfa14c06" />
+
+The 'medium' severities were removed by updating the jquery version to 3.8.0 
+<img width="1626" height="86" alt="image" src="https://github.com/user-attachments/assets/2e3790ee-fb46-4b95-a1b6-596f3c6a5871" />
+
+App was retested locally successfully and then pushed to merge with the master branch.
 
