@@ -306,8 +306,15 @@ Test 5 - Result -> As Expected:
 <img width="497" height="456" alt="image" src="https://github.com/user-attachments/assets/81dcada8-361a-4aa4-9fb0-c4d0c5d4aa86" />
 
 
-Added Telemetry package to Repo:
 
+## Branch 9 - BP_Telemetry 
+
+Added Telemetry package to Repo:
 I initially tried to do this through Azure but the 'Application Insights' did would not work. After much troubleshooting, I decided to go back to what was shown during the classes.
 
 <img width="1362" height="646" alt="image" src="https://github.com/user-attachments/assets/721cb89e-cd88-4ee8-b7f3-aa17ab2daaa9" />
+
+Updated 'Startup.cs' for the Telemetry setup (AI Assisited) with 'Staging' slot settings changed/verified in Azure e.g the connection string:
+
+<img width="1327" height="757" alt="image" src="https://github.com/user-attachments/assets/f852c6c1-7edc-4d4a-bf75-ef3d2cc0022e" />
+
