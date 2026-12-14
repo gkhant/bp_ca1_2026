@@ -1,9 +1,9 @@
 ﻿<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
 
-@* CC2026 Dependency Vulnerability: jquery-validation-unobtrusive 3.2.12 has a known vulnerability (CVE-2020-11022) that allows for Cross-Site Scripting (XSS) attacks *@
+@* CC2026 Dependency Vulnerability: Reduce risk of cross-site scripting (XSS) attacks *@
 <script>
     $.validator.setdefaults({
-        escapehtml: true
+        escapeHtml: true
     });
 </script>
 
