@@ -328,3 +328,7 @@ Re-ran my Staging slot and telemetry can be seen:
 <img width="1842" height="995" alt="image" src="https://github.com/user-attachments/assets/e6230d51-862e-4b25-be80-f344d862bedb" />
 
 <img width="2247" height="1137" alt="image" src="https://github.com/user-attachments/assets/a7b1029f-3402-46c6-9ca4-944c033c4b9a" />
+
+Staging deployment Confirmed:
+<img width="2185" height="1222" alt="image" src="https://github.com/user-attachments/assets/1c903606-2921-4729-ba29-ee194ba36676" />
+
