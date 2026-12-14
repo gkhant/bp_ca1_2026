@@ -215,5 +215,7 @@ Dependency Check Report (v2)->
 The 'medium' severities were removed by updating the jquery version to 3.8.0 
 <img width="1626" height="86" alt="image" src="https://github.com/user-attachments/assets/2e3790ee-fb46-4b95-a1b6-596f3c6a5871" />
 
-App was retested locally successfully and then pushed to merge with the master branch.
+App was retested locally successfully and then pushed to merge with the master branch. The Dependency Check Workflow ran with the report confirming no open vulnerabilities
+<img width="1462" height="947" alt="image" src="https://github.com/user-attachments/assets/215778a5-3c2c-47d4-89ed-e2cd0e06019e" />
+
 
